@@ -1,0 +1,28 @@
+###listar usuarios
+GET http://127.0.0.1:8000/api/usuario
+
+###guardar usuario
+POST http://127.0.0.1:8000/api/usuario
+Content-Type: application/json
+
+{
+    "name": "pedro",
+    "email": "elpedro@mail.com",
+    "password": "pedro54321"
+}
+
+###mostrar usuario
+GET http://127.0.0.1:8000/api/usuario/2
+
+###modificar usuario
+PUT http://127.0.0.1:8000/api/usuario/2
+Content-Type: application/json
+
+{
+    "name": "alvaro modificado",
+    "email": "flechas@mail.com",
+    "password": "flechas4321"
+}
+
+###eliminar usuario
+DELETE http://127.0.0.1:8000/api/usuario/2
